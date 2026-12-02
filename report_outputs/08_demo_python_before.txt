@@ -1,0 +1,13 @@
+$ mypy_demo.py
+good: 48.5
+Traceback (most recent call last):
+  File "C:\Users\RM-1\Desktop\lab8_quality\mypy_demo.py", line 20, in <module>
+    demo()
+    ~~~~^^
+  File "C:\Users\RM-1\Desktop\lab8_quality\mypy_demo.py", line 16, in demo
+    print("bad:", total_debit(bad))
+                  ~~~~~~~~~~~^^^^^
+  File "C:\Users\RM-1\Desktop\lab8_quality\mypy_demo.py", line 7, in total_debit
+    result += record["debit"]
+TypeError: unsupported operand type(s) for +=: 'float' and 'str'
+[код возврата: 1]

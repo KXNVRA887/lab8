@@ -1,0 +1,4 @@
+$ -m black --check app
+All done! ✨ 🍰 ✨
+5 files would be left unchanged.
+[код возврата: 0]

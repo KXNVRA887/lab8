@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ЛР8: автозапуск (окружение + все проверки)",
+      "type": "shell",
+      "command": "python",
+      "args": ["${workspaceFolder}/scripts/bootstrap.py"],
+      "windows": { "command": "py", "args": ["-3", "${workspaceFolder}/scripts/bootstrap.py"] },
+      "runOptions": { "runOn": "folderOpen" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": false, "clear": true },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "ЛР8: запустить app/main.py",
+      "type": "shell",
+      "command": "${command:python.interpreterPath}",
+      "args": ["${workspaceFolder}/app/main.py"],
+      "problemMatcher": []
+    },
+    {
+      "label": "ЛР8: ruff + flake8 + black --check + mypy",
+      "type": "shell",
+      "command": "${command:python.interpreterPath} -m ruff check app && ${command:python.interpreterPath} -m flake8 app && ${command:python.interpreterPath} -m black --check app && ${command:python.interpreterPath} -m mypy app",
+      "problemMatcher": []
+    },
+    {
+      "label": "ЛР8: mypy mypy_demo.py (вариант Б)",
+      "type": "shell",
+      "command": "${command:python.interpreterPath}",
+      "args": ["-m", "mypy", "mypy_demo.py"],
+      "problemMatcher": []
+    }
+  ]
+}

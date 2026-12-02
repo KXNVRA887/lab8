@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "app/main.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/main.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "monolith.py (эталон)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/monolith.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "mypy_demo.py (вариант Б)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mypy_demo.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

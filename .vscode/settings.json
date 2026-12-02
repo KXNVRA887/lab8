@@ -1,0 +1,23 @@
+{
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}/app"],
+  "files.encoding": "utf8",
+  "editor.rulers": [88],
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports.ruff": "explicit",
+      "source.fixAll.ruff": "explicit"
+    }
+  },
+  "black-formatter.args": ["--line-length", "88"],
+  "mypy-type-checker.args": ["--config-file=pyproject.toml"],
+  "mypy-type-checker.targets": ["app"],
+  "flake8.args": ["--config=.flake8"],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.mypy_cache": true,
+    "**/.ruff_cache": true
+  }
+}

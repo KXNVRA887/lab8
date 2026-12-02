@@ -1,0 +1,5 @@
+$ -m mypy report_outputs/mypy_demo_fixed.py
+report_outputs\mypy_demo_fixed.py:7: error: Unsupported operand types for + ("float" and "str")  [operator]
+report_outputs\mypy_demo_fixed.py:7: note: Right operand is of type "str | float"
+Found 1 error in 1 file (checked 1 source file)
+[код возврата: 1]

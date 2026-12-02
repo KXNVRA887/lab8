@@ -1,0 +1,4 @@
+$ report_outputs/mypy_demo_fixed.py
+good: 48.5
+bad: 55.0
+[код возврата: 0]
